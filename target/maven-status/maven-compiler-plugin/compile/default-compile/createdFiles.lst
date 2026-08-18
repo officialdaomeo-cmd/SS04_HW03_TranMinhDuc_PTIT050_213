@@ -1,0 +1,9 @@
+com\rikkeiacademy\logistics\dto\IncidentExtraction.class
+com\rikkeiacademy\logistics\repository\IncidentRepository.class
+com\rikkeiacademy\logistics\exception\ValidationException.class
+com\rikkeiacademy\logistics\entity\Urgency.class
+com\rikkeiacademy\logistics\config\MockAiConfig.class
+com\rikkeiacademy\logistics\runner\AppRunner.class
+com\rikkeiacademy\logistics\service\IncidentETLService.class
+com\rikkeiacademy\logistics\entity\IncidentReport.class
+com\rikkeiacademy\logistics\AiIncidentEtlApplication.class

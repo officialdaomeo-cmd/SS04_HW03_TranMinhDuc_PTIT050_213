@@ -1,0 +1,9 @@
+C:\Users\MY PC\OneDrive\CuocSongMoi\bt3\ai-incident-etl\src\main\java\com\rikkeiacademy\logistics\AiIncidentEtlApplication.java
+C:\Users\MY PC\OneDrive\CuocSongMoi\bt3\ai-incident-etl\src\main\java\com\rikkeiacademy\logistics\config\MockAiConfig.java
+C:\Users\MY PC\OneDrive\CuocSongMoi\bt3\ai-incident-etl\src\main\java\com\rikkeiacademy\logistics\dto\IncidentExtraction.java
+C:\Users\MY PC\OneDrive\CuocSongMoi\bt3\ai-incident-etl\src\main\java\com\rikkeiacademy\logistics\entity\IncidentReport.java
+C:\Users\MY PC\OneDrive\CuocSongMoi\bt3\ai-incident-etl\src\main\java\com\rikkeiacademy\logistics\entity\Urgency.java
+C:\Users\MY PC\OneDrive\CuocSongMoi\bt3\ai-incident-etl\src\main\java\com\rikkeiacademy\logistics\exception\ValidationException.java
+C:\Users\MY PC\OneDrive\CuocSongMoi\bt3\ai-incident-etl\src\main\java\com\rikkeiacademy\logistics\repository\IncidentRepository.java
+C:\Users\MY PC\OneDrive\CuocSongMoi\bt3\ai-incident-etl\src\main\java\com\rikkeiacademy\logistics\runner\AppRunner.java
+C:\Users\MY PC\OneDrive\CuocSongMoi\bt3\ai-incident-etl\src\main\java\com\rikkeiacademy\logistics\service\IncidentETLService.java
